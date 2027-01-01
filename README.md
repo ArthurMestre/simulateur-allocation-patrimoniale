@@ -11,6 +11,14 @@ Projet étudiant à but pédagogique. Ce n'est pas un conseil en investissement.
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
+.venv/bin/streamlit run app.py
+```
+
+La page s'ouvre dans le navigateur : on règle le profil avec des curseurs et les résultats se mettent à jour en direct.
+
+Sans interface, la synthèse PDF se génère en ligne de commande, et les tests se lancent avec pytest :
+
+```bash
 .venv/bin/python main.py --age 40 --horizon 15 --tolerance 3 --capital 60000 --versement-mensuel 300
 .venv/bin/python -m pytest
 ```
